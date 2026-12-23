@@ -1,0 +1,261 @@
+{
+ "designs": {
+  "cycle2": {
+   "low": 59,
+   "rise": 3,
+   "run": 10,
+   "n": 5,
+   "W": 55,
+   "toe": 3,
+   "px": 16,
+   "pz": 15,
+   "anchor": 1,
+   "back": [
+    [
+     58,
+     74
+    ],
+    [
+     84,
+     30
+    ],
+    [
+     125,
+     12
+    ]
+   ]
+  },
+  "r3-a": {
+   "low": 61,
+   "rise": 3,
+   "run": 10,
+   "n": 4,
+   "W": 55,
+   "C": 3,
+   "toe": 2,
+   "px": 16,
+   "pz": 15,
+   "anchor": 1,
+   "walls": 5,
+   "infill": 15,
+   "back": [
+    [
+     48,
+     73
+    ],
+    [
+     66,
+     16
+    ],
+    [
+     115,
+     8
+    ]
+   ]
+  },
+  "r3-b": {
+   "low": 61,
+   "rise": 3,
+   "run": 10,
+   "n": 4,
+   "W": 55,
+   "C": 3,
+   "toe": 2,
+   "px": 16,
+   "pz": 15,
+   "anchor": 1,
+   "walls": 5,
+   "infill": 15,
+   "back": [
+    [
+     48,
+     73
+    ],
+    [
+     66,
+     22
+    ],
+    [
+     115,
+     8
+    ]
+   ]
+  },
+  "r3-a-28": {
+   "low": 61,
+   "rise": 3,
+   "run": 10,
+   "n": 4,
+   "W": 55,
+   "C": 3,
+   "toe": 2,
+   "px": 16,
+   "pz": 15,
+   "anchor": 1,
+   "walls": 5,
+   "infill": 15,
+   "back": [
+    [
+     48,
+     73
+    ],
+    [
+     66,
+     16
+    ],
+    [
+     115,
+     8
+    ]
+   ],
+   "lh": 0.28
+  },
+  "cycle2-28": {
+   "low": 59,
+   "rise": 3,
+   "run": 10,
+   "n": 5,
+   "W": 55,
+   "toe": 3,
+   "px": 16,
+   "pz": 15,
+   "anchor": 1,
+   "back": [
+    [
+     58,
+     74
+    ],
+    [
+     84,
+     30
+    ],
+    [
+     125,
+     12
+    ]
+   ],
+   "lh": 0.28
+  },
+  "r3-a-24": {
+   "low": 61,
+   "rise": 3,
+   "run": 10,
+   "n": 4,
+   "W": 55,
+   "C": 3,
+   "toe": 2,
+   "px": 16,
+   "pz": 15,
+   "anchor": 1,
+   "walls": 5,
+   "infill": 15,
+   "back": [
+    [
+     48,
+     73
+    ],
+    [
+     66,
+     16
+    ],
+    [
+     115,
+     8
+    ]
+   ],
+   "lh": 0.24
+  }
+ },
+ "results": {
+  "cycle2": {
+   "ok": true,
+   "slice": "Success.",
+   "warn": "",
+   "g": 109.1,
+   "h": 2.16,
+   "teeth": 25,
+   "nominal": 1.35,
+   "worst": 0.97,
+   "tip_worst": 0.97,
+   "climb_worst": 1.25,
+   "sticks_out": 95,
+   "max_lift": 3,
+   "stress": 20.9
+  },
+  "r3-a": {
+   "ok": true,
+   "slice": "Success.",
+   "warn": "",
+   "g": 99.5,
+   "h": 2.03,
+   "teeth": 25,
+   "nominal": 1.39,
+   "worst": 1.0,
+   "tip_worst": 1.0,
+   "climb_worst": 1.25,
+   "sticks_out": 95,
+   "max_lift": 3,
+   "stress": 20.6
+  },
+  "r3-b": {
+   "ok": true,
+   "slice": "Success.",
+   "warn": "",
+   "g": 101.4,
+   "h": 2.05,
+   "teeth": 25,
+   "nominal": 1.39,
+   "worst": 1.0,
+   "tip_worst": 1.0,
+   "climb_worst": 1.25,
+   "sticks_out": 95,
+   "max_lift": 3,
+   "stress": 20.4
+  },
+  "r3-a-28": {
+   "ok": true,
+   "slice": "Success.",
+   "warn": "",
+   "g": 100.0,
+   "h": 1.85,
+   "teeth": 25,
+   "nominal": 1.39,
+   "worst": 1.0,
+   "tip_worst": 1.0,
+   "climb_worst": 1.25,
+   "sticks_out": 95,
+   "max_lift": 3,
+   "stress": 20.6
+  },
+  "cycle2-28": {
+   "ok": true,
+   "slice": "Success.",
+   "warn": "",
+   "g": 110.6,
+   "h": 2.01,
+   "teeth": 25,
+   "nominal": 1.35,
+   "worst": 0.97,
+   "tip_worst": 0.97,
+   "climb_worst": 1.25,
+   "sticks_out": 95,
+   "max_lift": 3,
+   "stress": 20.9
+  },
+  "r3-a-24": {
+   "ok": true,
+   "slice": "Success.",
+   "warn": "",
+   "g": 99.6,
+   "h": 1.91,
+   "teeth": 25,
+   "nominal": 1.39,
+   "worst": 1.0,
+   "tip_worst": 1.0,
+   "climb_worst": 1.25,
+   "sticks_out": 95,
+   "max_lift": 3,
+   "stress": 20.6
+  }
+ }
+}

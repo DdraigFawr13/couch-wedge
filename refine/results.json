@@ -1,0 +1,18 @@
+{
+ "c3-final": {
+  "L": 130,
+  "W": 55,
+  "top": 74.0,
+  "vol": 400315,
+  "teeth": 25,
+  "climb": 1.73,
+  "tip": 1.32,
+  "lift": 0.5,
+  "mmsq": 2.78,
+  "cad_ok": true,
+  "slice": "Success.",
+  "warn": "",
+  "hours": 2.6,
+  "g": 131.2
+ }
+}

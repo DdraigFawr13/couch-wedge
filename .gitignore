@@ -1,0 +1,9 @@
+teeth/target/
+*.gcode
+result.json
+__pycache__/
+teeth/slice*/
+teeth/s[0-3].png
+teeth/couch-wedge-v5.*
+!teeth/couch-wedge-v5.json
+refine/*/
