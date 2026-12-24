@@ -7,3 +7,10 @@ teeth/s[0-3].png
 teeth/couch-wedge-v5.*
 !teeth/couch-wedge-v5.json
 refine/*/
+teeth/couch-wedge-v[78].*
+!teeth/couch-wedge-v[78].json
+teeth/look*.png
+teeth/v[78]_*.png
+teeth/q*.txt
+teeth/sva.txt
+teeth/process[78].json

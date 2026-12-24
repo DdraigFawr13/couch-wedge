@@ -9,7 +9,7 @@ fn run(line: &str) -> String {
     let teeth: Vec<Tooth> = kv.get("teeth").unwrap_or(&"").split('|').filter(|s| !s.is_empty()).map(|s| { let v: Vec<f64> = s.split(',').map(|q| q.parse().unwrap()).collect(); Tooth { x: v[0], z: v[1], bx: v[2], tx: v[3], wz: v[4], tz: v[5], d: v[6], rake: v[7] } }).collect();
     let (pile, ei, yarn, mu, mub, bind) = (g("pile", 10.), g("EI", 4.), g("yarn", 1.), g("mu", 0.25), g("muBack", 0.3), g("bind", 1e9));
     let (lx, lz, dir, v0, dt, m) = (g("Lx", 32.), g("Lz", 15.), g("dir", 1.), g("v", 0.04), g("dt", 0.03), g("seg", 8.) as usize);
-    let load = g("N", 400.) * lx * lz / (115. * 55.); let drag = g("drag", 14.); let settle = g("settle", 420.);
+    let load1 = g("N", 400.) * lx * lz / (115. * 55.); let pre = g("pre", 0.) * lx * lz / (115. * 55.); let drag = g("drag", 14.); let settle = g("settle", 420.);
     let (nx, nz) = ((lx / g("sx", 3.2)).round().max(3.) as usize, (lz / g("sz", 2.8)).round().max(3.) as usize);
     let (t, ds) = (nx * nz, pile / m as f64); let n = t * m;
     let mut s: i64 = (g("seed", 1.) as i64) * 7919 + 1; let mut rnd = || { s = (s * 16807) % 2147483647; s as f64 / 2147483647. - 0.5 };
@@ -22,7 +22,7 @@ fn run(line: &str) -> String {
     let (mut sum, mut cnt, mut fs, mut fc, mut up, mut un, mut y0, mut tmax) = (0., 0., 0., 0., 0., 0., 0., 0f64); let win = drag - 8.;
     let mut bins = vec![(0f64, 0f64); drag.ceil() as usize + 1];
     for st in 0..steps {
-        let dg = st >= ns; if st == ns { y0 = y; } let vx = if dg { dir * v0 * ((st - ns) as f64 * dt / 25.).min(1.) } else { 0. }; x += vx * dt;
+        let load = if pre > 0. && st < ns / 2 { pre } else { load1 }; let dg = st >= ns; if st == ns { y0 = y; } let vx = if dg { dir * v0 * ((st - ns) as f64 * dt / 25.).min(1.) } else { 0. }; x += vx * dt;
         let mut f = vec![[0f64; 3]; n];
         if st % 15 == 0 { pairs.clear(); let gg = (r2 + 0.6) * (r2 + 0.6);
             for i in 0..n { if dead[i / m] { continue; } for j in ((i / m + 1) * m)..n { let dy = p[i][1] - p[j][1]; if dy * dy >= gg || dead[j / m] { continue; } let dx = wrap(p[i][0] - p[j][0], lx); if dx * dx >= gg { continue; } let dz = wrap(p[i][2] - p[j][2], lz); if dx * dx + dy * dy + dz * dz < gg { pairs.push((i as u32, j as u32)); } } } }
@@ -52,7 +52,7 @@ fn run(line: &str) -> String {
         if dg { let (gr, ax) = (-bx * dir / load, x.abs()); up += by; un += 1.; if ax >= win { sum += gr; cnt += 1.; } if (1. ..3.).contains(&ax) { fs += gr; fc += 1.; } let b = &mut bins[ax as usize]; b.0 += gr; b.1 += 1.; }
     }
     let pk = bins.iter().filter(|b| b.1 > 10.).map(|b| b.0 / b.1).fold(f64::MIN, f64::max);
-    format!("{{\"grip\":{:.3},\"first3mm\":{:.3},\"peak\":{:.3},\"squash\":{:.0},\"tuftPull\":{:.1},\"torn\":{:.3},\"liftBalance\":{:.3},\"curve\":[{}]}}", sum / cnt, fs / fc, pk, (1. - (y0 - yarn) / pile) * 100., tmax, dead.iter().filter(|d| **d).count() as f64 / t as f64, up / un / load, bins.iter().filter(|b| b.1 > 10.).map(|b| format!("{:.2}", b.0 / b.1)).collect::<Vec<_>>().join(","))
+    format!("{{\"grip\":{:.3},\"first3mm\":{:.3},\"peak\":{:.3},\"squash\":{:.2},\"tuftPull\":{:.1},\"torn\":{:.3},\"liftBalance\":{:.3},\"curve\":[{}]}}", sum / cnt, fs / fc, pk, (1. - (y0 - yarn) / pile) * 100., tmax, dead.iter().filter(|d| **d).count() as f64 / t as f64, up / un / load1, bins.iter().filter(|b| b.1 > 10.).map(|b| format!("{:.2}", b.0 / b.1)).collect::<Vec<_>>().join(","))
 }
 fn main() {
     let mut s = String::new(); std::io::stdin().read_to_string(&mut s).unwrap(); let jobs: Vec<&str> = s.lines().filter(|l| !l.trim().is_empty()).collect();

@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<title>The couch wedge story</title>
+<meta name="claude:search" content="Illustrated one-page infographic on designing a 3D-printed wedge that stops a couch sliding on carpet. Shows how it grips, the versions from solid block to two-footed arch, why it rocked on real carpet, a grip comparison, drop strength, ideas that failed, and what is still untested. Bold blue, pink, red and yellow drawings. Also known as a design story, maker report or project recap.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Gabarito:wght@500;700;800&family=Figtree:wght@400;600;700&display=swap">
+<style>
+:root{color-scheme:light;--wall:#ffd3cd;--carpet:#2438a8;--deep:#17247a;--couch:#d23a26;--wedge:#ffc629;--ink:#1a1d3d;--paper:#fff}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--carpet);color:var(--ink);font:17px/1.5 Figtree,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3,b.n{font-family:Gabarito,Figtree,system-ui,sans-serif;line-height:1.05;margin:0;text-wrap:balance}
+h1{font-size:clamp(36px,6vw,54px);font-weight:800}h2{font-size:clamp(29px,4.4vw,42px);font-weight:800}h3{font-size:21px;font-weight:700}
+p{margin:0;max-width:62ch}svg{display:block;width:100%}
+.band{padding:clamp(34px,5vw,64px) max(5vw,18px)}.in{max-width:1080px;margin:auto;display:grid;gap:26px}
+.hero{background:var(--wall)}.hero .band{padding-bottom:8px}.hero .in{gap:14px}.hero p{font-size:19px}
+#scene{height:auto}#scene text{font:700 7.5px Figtree,sans-serif;fill:var(--ink)}
+.blue{background:var(--carpet);color:#fff}.white{background:var(--paper)}.pink{background:var(--wall)}.red{background:var(--couch);color:#fff}
+.v{display:grid;grid-template-columns:150px 1fr;gap:4px 22px;align-items:center;padding:12px 0;border-top:1px solid #ffffff40}
+.v svg{grid-row:span 2}.v p{font-size:16px}
+.bar{display:flex;align-items:center;gap:10px;margin-top:8px;font-weight:700;white-space:nowrap}.bar i{display:block;height:18px;border-radius:0 4px 4px 0;flex:none}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:22px}.two figure{margin:0;display:grid;gap:10px;align-content:start}figcaption{font-size:16px}
+.g{display:grid;gap:14px}.g div{display:grid;gap:4px}.g .bar{margin:0;font-size:20px}.g .bar i{height:30px}
+.note{font-size:15px}
+.drop b.n{color:var(--couch)!important}.fails{display:grid;grid-template-columns:repeat(2,1fr);gap:24px 32px}.fails b.n{display:block;font-size:38px;color:var(--couch);margin-bottom:6px}
+.three{display:grid;grid-template-columns:repeat(3,1fr);gap:26px}.three b.n{display:block;font-size:54px;color:var(--wedge);margin-bottom:6px}
+a{color:inherit;text-underline-offset:3px}
+@media(max-width:600px){.v{grid-template-columns:96px 1fr;gap:4px 14px}.two{gap:14px}.fails,.three{grid-template-columns:1fr}#scene text{font-size:9.7px}}
+</style></head><body>
+<header class="hero"><div class="band"><div class="in">
+<h1>The couch kept sliding, so we designed a wedge</h1>
+<p>It is a small 3D-printed block that hooks the couch on top and digs into the carpet below. It took eight versions to get here, and a real carpet to show us what we'd missed.</p>
+</div></div>
+<svg id="scene" viewBox="-120 -112 290 142" role="img" aria-label="Side view: the couch's front edge sits against a step on the yellow wedge. The wedge stands on two ribbed feet with an arch between them, and the ribs bite into blue carpet."></svg></header>
+
+<main><section class="band blue"><div class="in">
+<h2>It got lighter until it got wobbly</h2>
+<p>Every round, we changed the shape and repeated the strength and tipping checks. All are drawn to the same scale. Weight and print time are for one wedge.</p>
+<div id="vers"></div></div></section>
+
+<section class="band white"><div class="in">
+<h2>An awkward question: do the teeth work?</h2>
+<p>By version 4, three rounds had gone into the body, and nobody had tested the part that touches the carpet. So we built a carpet in the computer, tuft by tuft, and dragged 18 undersides through it.</p>
+<div class="two">
+<figure><svg id="ua" viewBox="0 0 115 55" role="img" aria-label="Underside with 25 separate small teeth"></svg><figcaption><b>Before: 25 pointed teeth.</b> Tufts slip between them, and about 1 in 9 rips out.</figcaption></figure>
+<figure><svg id="ub" viewBox="0 0 115 55" role="img" aria-label="Underside with 7 full-width ribs"></svg><figcaption><b>After: 7 full-width ribs.</b> No tuft can slip past, and none ripped out.</figcaption></figure></div>
+<h3>Sideways pull it resists for every 10 lb pressing down</h3>
+<div class="g" id="grip"></div>
+<p class="note">Simulated, averaged over short, medium and plush carpet. The ribs beat the teeth by 69% on average. These runs put about 67 lb on the wedge. Version 8's five wider ribs hold about as well. With 180 lb on it, forcing the couch to slide could still pull some tufts out.</p>
+</div></section>
+
+<section class="band blue"><div class="in">
+<h2>Then the real one rocked</h2>
+<p>We printed the first version and put it under the couch. It rocked on the carpet. Our tests had asked whether the wedge would tip over on a hard floor, and the pretend carpet had held it level, so neither could show a wobble.</p>
+<h3>How far it tilts as the couch presses and shoves</h3>
+<div class="g" id="rock"></div>
+<p class="note">Simulated, on medium carpet over a foam pad. We had to guess how soft the pad is.</p>
+<div class="two">
+<figure><svg id="ra" viewBox="-4 -88 164 106" role="img" aria-label="Version 5: the couch presses near one end of a long flat base"></svg><figcaption><b>Version 5: weight on one end.</b> With the couch just resting on it, only 30% of the base touched the carpet.</figcaption></figure>
+<figure><svg id="rb" viewBox="-4 -88 164 106" role="img" aria-label="Version 8: the couch presses between two separate feet"></svg><figcaption><b>Version 8: weight between two feet.</b> Like a table, it has nothing in the middle to pivot on.</figcaption></figure></div>
+</div></section>
+
+<section class="band white"><div class="in">
+<h2>What if someone drops the couch?</h2>
+<p>Another thing we hadn't checked. These are estimates for version 8 with about 45 lb of couch landing on one wedge.</p>
+<div class="three drop">
+<div><b class="n">⅛ in</b><h3>Fine</h3><p>Stays inside our safety limit.</p></div>
+<div><b class="n">⅜ in</b><h3>Should hold</h3><p>Past the safety limit, but below where printed plastic usually breaks.</p></div>
+<div><b class="n">1 in</b><h3>Could break</h3><p>Set the couch down gently.</p></div>
+</div></div></section>
+
+<section class="band pink"><div class="in">
+<h2>Good-sounding ideas that lost</h2>
+<div class="fails">
+<div><b class="n">6 g heavier</b><h3>Cutting holes to save plastic</h3><p>Prints are mostly hollow already. Holes add new walls, so the part gained weight.</p></div>
+<div><b class="n">41–98% ripped out</b><h3>Hooked teeth</h3><p>They grab hard, then tear the tufts out of the carpet.</p></div>
+<div><b class="n">13% over the limit</b><h3>A slimmer body</h3><p>It was the lightest of all at 91 g, but the plastic was overstressed.</p></div>
+<div><b class="n">10–24% less hold</b><h3>Rounding every edge</h3><p>Edges you touch are softened. The steps that catch the couch had to stay sharp.</p></div>
+<div><b class="n">Nearly 2× the rocking</b><h3>Filling in the arch</h3><p>It's stronger, but the middle touches the carpet and the wedge pivots on it.</p></div>
+<div><b class="n">28% more stress</b><h3>A taller arch</h3><p>Version 7 saved 11 g this way. It wasn't worth the lost strength.</p></div>
+</div></div></section>
+
+<section class="band blue"><div class="in">
+<h2>How we kept ourselves honest</h2>
+<div class="three">
+<div><b class="n">20 of 20</b><p>The ribs won on every one of 20 new random carpets, not just the ones used to pick them.</p></div>
+<div><b class="n">24×</b><p>One tooth looked 24 times better. That was a mistake in the simulation: its tufts could never tear out. We fixed it, and that tooth lost.</p></div>
+<div><b class="n">8 of 8</b><p>We changed the friction, the weight and the carpet strength. The ribs still won each time.</p></div>
+</div></div></section>
+
+<section class="band red"><div class="in">
+<h2>What we don't know yet</h2>
+<p>Version 8 hasn't been printed yet. Its numbers come from a computer, not a living room, so the real test is still to come: put it under the couch and see if it stays still. Only friction stops the couch sliding sideways along the wedge, and we haven't tested months of constant weight.</p>
+<p>Want to print one? Pick version 8, not version 5. The files are free at <a href="https://github.com/DdraigFawr13/couch-wedge">github.com/DdraigFawr13/couch-wedge</a>. It fits gaps of about 2.3 to 2.75 inches.</p>
+<p class="note">Designed with Claude and SolidCraft.</p>
+</div></section></main>
+<script>{
+const $=i=>document.getElementById(i);
+const V=[
+[[[6,0],[134,0],[140,6],[140,69.5],[134,75.5],[108,75.5],[108,74],[99,74],[99,72.5],[90,72.5],[90,71],[81,71],[81,69.5],[72,69.5],[72,68],[63,68],[63,66.5],[54,66.5],[54,65],[45,65],[45,63.5],[36,63.5],[36,62],[27,62],[27,60.5],[18,60.5],[18,59],[9,59],[9,57.5],[6,57.5],[0,51.5],[0,6]],202.3,4.2,'Version 1','A solid block. Its low steps barely stopped the couch climbing over.'],
+[[[6,0],[124,0],[130,6],[130,15],[84,74],[72,74],[72,71.5],[60,71.5],[60,69],[48,69],[48,66.5],[36,66.5],[36,64],[24,64],[24,61.5],[12,61.5],[12,59],[6,59],[0,53],[0,6]],131.2,2.6,'Version 2','Taller steps and a sloped back.'],
+[[[6,0],[122,0],[125,3],[125,12],[84,30],[58,74],[50,74],[50,71],[40,71],[40,68],[30,68],[30,65],[20,65],[20,62],[10,62],[10,59],[6,59],[0,53],[0,6]],109.1,2.2,'Version 3','A steeper back and a long, low foot, so it is harder to tip.'],
+[[[3,0],[113,0],[115,2],[115,8],[66,16],[48,73],[40,73],[40,70],[30,70],[30,67],[20,67],[20,64],[10,64],[10,61],[3,61],[0,58],[0,3]],99.5,2.0,'Version 4','Shorter and slimmer, with less bulk in the body.'],
+[[[0,0],[115,0],[115,8],[66,16],[48,73],[40,73],[40,70],[30,70],[30,67],[20,67],[20,64],[10,64],[10,61],[0,61]],104.7,2.1,'Version 5','Full-width ribs and rounded edges. Half the weight of the first, and it looked finished.'],
+[[[0,0],[24,0],[66,28],[88,28],[116,0],[156,0],[156,7],[122,24],[100,73],[92,73],[92,70],[82,70],[82,67],[72,67],[72,64],[62,64],[62,61],[52,61],[32,24],[0,7]],156.2,3.1,'Version 7','Two wide feet to stop the rocking. Version 6 was a test on the way here.'],
+[[[0,0],[24,0],[64,18],[90,18],[116,0],[156,0],[156,8],[128,22],[100,73],[92,73],[92,70],[82,70],[82,67],[72,67],[72,64],[62,64],[62,61],[52,61],[28,22],[0,8]],166.5,3.2,'Version 8','A lower, thicker arch, for 11 g more. It handles a dropped couch better.']];
+const R={0:3,1:1.5,2:3,3:10,4:4,13:4},R8={0:2,1:2,2:8,3:8,4:2,5:2,6:3,7:10,8:4,17:3,18:10,19:3},RR=[{},{},{},{},R,R8,R8];
+const path=(P,r={})=>'M'+P.map((p,i)=>{const n=P.length,a=P[(i+n-1)%n],b=P[(i+1)%n],q=r[i];if(!q)return p[0]+' '+-p[1];
+ const u=v=>{const x=v[0]-p[0],y=v[1]-p[1],l=Math.hypot(x,y);return[x/l,y/l]},A=u(a),B=u(b),t=q/Math.tan(Math.acos(A[0]*B[0]+A[1]*B[1])/2);
+ return `${p[0]+A[0]*t} ${-(p[1]+A[1]*t)}Q${p[0]} ${-p[1]} ${p[0]+B[0]*t} ${-(p[1]+B[1]*t)}`}).join('L')+'Z';
+const teeth=(x0,n,p)=>Array.from({length:n},(_,i)=>{const x=x0+i*p;return `M${x} -.5V0L${x+6.8} 7H${x+8}V-.5Z`}).join('');
+const T=[[7,10,13],[20,7,16],[18,7,16],[9,7,16],[9,7,16]],feet=o=>teeth(o,2,16)+teeth(o+116,3,16),rib=i=>i>4?feet(0):teeth(...T[i]);
+$('vers').innerHTML=V.map(([P,g,h,n,t],i)=>`<div class="v"><svg viewBox="-3 -79 162 90" aria-hidden="true"><path d="${path(P,RR[i])}${rib(i)}" fill="${i==6?'var(--wedge)':'#fff'}"/></svg><div><h3>${n}</h3><p>${t}</p></div><div class="bar"><i style="width:${g/202.3*54}%;background:${i==6?'var(--wedge)':'#fff'}"></i>${Math.round(g)} g, ${h.toFixed(1)} h</div></div>`).join('');
+const G=[['A flat block',2.5,'#8b93c9'],['Pointed teeth',11,'#8b93c9'],['Full-width ribs',19,'var(--couch)']];
+$('grip').innerHTML=G.map(([n,v,c])=>`<div><span>${n}</span><span class="bar"><i style="width:${v/19*78}%;background:${c}"></i>${v} lb</span></div>`).join('');
+$('rock').innerHTML=[['Version 1',6,'6°'],['Version 5',14,'tips into the couch'],['Version 8',1,'1°']].map(([n,v,l],i)=>`<div><span>${n}</span><span class="bar"><i style="width:${v/14*46}%;background:${i==2?'var(--wedge)':'#fff'}"></i>${l}</span></div>`).join('');
+const load=x=>`<path d="M${x} -79V-66M${x-4} -70L${x} -65L${x+4} -70" fill="none" stroke="#ff8d7a" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>`,pile='<rect x="-4" y="0" width="164" height="18" fill="#5268e0"/>';
+$('ra').innerHTML=pile+`<g transform="translate(22 0) rotate(-7 15 0)"><path d="${path(V[4][0],R)}${teeth(9,7,16)}" fill="#fff"/></g>`+`<g transform="translate(-2 -6)">${load(37)}</g>`;
+$('rb').innerHTML=pile+`<path d="${path(V[6][0],R8)}${feet(0)}" fill="#ffc629"/>`+load(67);
+const base='<rect width="115" height="55" rx="2.5" fill="#ffc629"/>',sh='#b87900',ti='#5b3a00';let a=base,b=base;
+for(let i=0;i<7;i++){const x=9+16*i,o=i%2;for(let k=0;k<(o?3:4);k++){const z=(o?8.5:1)+15*k;a+=`<path d="M${x} ${z}h8v8h-8z" fill="${sh}"/><path d="M${x+6.8} ${z+6.8}h1.2v1.2h-1.2z" fill="${ti}"/>`}
+b+=`<path d="M${x} 0h8v55h-8z" fill="${sh}"/><path d="M${x+6.8} 0h1.2v55h-1.2z" fill="${ti}"/>`}
+$('ua').innerHTML=a;$('ub').innerHTML=b;
+// hero: wedge drawn from its real outline; the couch rests on the second step, 64 mm above the carpet
+let f='';for(let x=-122;x<173;x+=2.1){const fr=x>-53&&x<-27,m=(((fr?x+52:x-64)%16)+16)%16,in_=fr||(x>63&&x<105),lean=in_?(m>8?2.5+(16-m)*.25:1.5):Math.sin(x*1.7)*1.2,top=in_?(m<8?m*.98:0):-3+Math.sin(x*2.3)*1.2;
+f+=`<path d="M${x} 16Q${x} ${8+top/2} ${x+lean} ${top}" stroke="${Math.round(x*7)%3?'#5268e0':'#7d90f2'}"/>`}
+$('scene').innerHTML=`<defs><clipPath id="bb"><rect x="-120" y="-112" width="290" height="142"/></clipPath></defs><g clip-path="url(#bb)">
+<rect x="-120" y="0" width="290" height="32" fill="#17247a"/>
+<path d="M-92 -66h16l-4 66h-8z" fill="#6b3a22"/><path d="M-76 -66l-4 66h-3l3-66z" fill="#4d2816"/>
+<path d="M-130 -120H-52V-92H-130Z" fill="#a82a19"/>
+<path d="M-130 -106H6Q19 -106 19 -96V-88H-130Z" fill="#ea5a43"/><path d="M-130 -88H20V-67Q20 -64 17 -64H-130Z" fill="#d23a26"/><path d="M-130 -72H20V-67Q20 -64 17 -64H-130Z" fill="#a82a19"/>
+<path d="M-130 -64H20L12 0H-130Z" fill="#1a1d3d" opacity=".13"/>
+<g fill="none" stroke-width="1.7" stroke-linecap="round">${f}</g>
+<g transform="translate(-52 0)"><path d="${path(V[6][0],R8)}${feet(0)}" fill="#ffc629"/></g><path d="M101 -6.5L74 -19.5Q72.5 -20.5 71.5 -22L45.5 -70H48L73.5 -23.5Q74.5 -22 76 -21L101 -8.8Z" fill="#fff" opacity=".55"/>
+<g fill="none" stroke="#1a1d3d" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"><path d="M-46 -78H-8M-14 -83L-7 -78L-14 -73" stroke="#fff" stroke-width="2.6"/><path d="M61 -84.5L25 -73"/><path d="M99 -34V-14"/></g>
+<text x="64" y="-83">Steps catch the couch</text><text x="166" y="-39" text-anchor="end">Two steady feet</text><text x="1" y="26" style="fill:#fff">Ribs bite into the carpet</text></g>`;
+}</script></body></html>
