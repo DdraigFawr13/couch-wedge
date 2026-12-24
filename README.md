@@ -45,7 +45,7 @@ were changed. The simulation ranks designs; it doesn't give the real holding for
 - `couch-wedge.*`, `make_wedge.py`: the first design
 - `refine/`: the cycles that led to v4, with scripts and results
 - `teeth/`: the carpet simulation and experiment. [`PROTOCOL.md`](teeth/PROTOCOL.md) has the plan, changes and results. Run it with `cargo build --release`, then `node experiment.mjs` (about 4 minutes). `build_v8.py` makes the part, `rock.py` is the rocking model and `drop.py` the drop estimate.
-- `infographic/`: the story on one page, as a picture and a web page
+- `infographic/`: the whole story as a [poster](infographic/couch-wedge-poster.png), a long picture and a web page
 - `slicer/`: the Bambu Studio presets used
 
 The Python scripts expect Windows, SolidCraft and Bambu Studio. The stress runs also use `section_stress.py` from a separate skill that isn't included here.
