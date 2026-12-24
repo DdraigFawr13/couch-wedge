@@ -8,7 +8,7 @@ A 3D-printed wedge that stops a couch sliding on carpet. It pushes in under the 
 
 ## Print it
 
-Open [`final/couch-wedge-v8-pair.3mf`](final/couch-wedge-v8-pair.3mf) in Bambu Studio. It holds two wedges with the settings saved. Delete one and print a single wedge first, to check it on your carpet.
+Open [`final/couch-wedge-v8-one.3mf`](final/couch-wedge-v8-one.3mf) in Bambu Studio and print one wedge first, to check it on your carpet. The settings are saved in the file. If it works, [`final/couch-wedge-v8-pair.3mf`](final/couch-wedge-v8-pair.3mf) prints two at once.
 
 | Setting | Value |
 |---|---|
